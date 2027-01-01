@@ -433,7 +433,7 @@ export default function Home() {
             <small>Premium American Barbershop</small>
           </span>
         </div>
-        <p>© 2026 Silver &amp; Cedar. Built for better hair days.</p>
+        <p>© 2027 Silver &amp; Cedar. Built for better hair days.</p>
         <div className="social">
           <a href="#" aria-label="Instagram">
             <Instagram size={17} />
